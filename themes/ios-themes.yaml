@@ -4,6 +4,10 @@
 # iOS Light Mode Theme - blue-red
 #
 ios-light-mode-blue-red-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-blue-red.jpg')"
   lovelace-background: var(--background-image)
@@ -27,7 +31,7 @@ ios-light-mode-blue-red-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -73,11 +77,27 @@ ios-light-mode-blue-red-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - blue-red
 #
 ios-light-mode-blue-red:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-blue-red.jpg')"
   lovelace-background: var(--background-image)
@@ -101,7 +121,7 @@ ios-light-mode-blue-red:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -147,11 +167,27 @@ ios-light-mode-blue-red:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - blue-red
 #
 ios-dark-mode-blue-red-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-blue-red.jpg')"
   lovelace-background: var(--background-image)
@@ -221,11 +257,27 @@ ios-dark-mode-blue-red-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - blue-red
 #
 ios-dark-mode-blue-red:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-blue-red.jpg')"
   lovelace-background: var(--background-image)
@@ -295,11 +347,27 @@ ios-dark-mode-blue-red:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - dark-blue
 #
 ios-light-mode-dark-blue-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-dark-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -323,7 +391,7 @@ ios-light-mode-dark-blue-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -369,11 +437,27 @@ ios-light-mode-dark-blue-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - dark-blue
 #
 ios-light-mode-dark-blue:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-dark-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -397,7 +481,7 @@ ios-light-mode-dark-blue:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -443,11 +527,27 @@ ios-light-mode-dark-blue:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - dark-blue
 #
 ios-dark-mode-dark-blue-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-dark-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -517,11 +617,27 @@ ios-dark-mode-dark-blue-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - dark-blue
 #
 ios-dark-mode-dark-blue:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-dark-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -591,11 +707,27 @@ ios-dark-mode-dark-blue:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - dark-green
 #
 ios-light-mode-dark-green-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-dark-green.jpg')"
   lovelace-background: var(--background-image)
@@ -619,7 +751,7 @@ ios-light-mode-dark-green-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -665,11 +797,27 @@ ios-light-mode-dark-green-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - dark-green
 #
 ios-light-mode-dark-green:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-dark-green.jpg')"
   lovelace-background: var(--background-image)
@@ -693,7 +841,7 @@ ios-light-mode-dark-green:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -739,11 +887,27 @@ ios-light-mode-dark-green:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - dark-green
 #
 ios-dark-mode-dark-green-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-dark-green.jpg')"
   lovelace-background: var(--background-image)
@@ -813,11 +977,27 @@ ios-dark-mode-dark-green-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - dark-green
 #
 ios-dark-mode-dark-green:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-dark-green.jpg')"
   lovelace-background: var(--background-image)
@@ -887,11 +1067,27 @@ ios-dark-mode-dark-green:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - light-blue
 #
 ios-light-mode-light-blue-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-light-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -915,7 +1111,7 @@ ios-light-mode-light-blue-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -961,11 +1157,27 @@ ios-light-mode-light-blue-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - light-blue
 #
 ios-light-mode-light-blue:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-light-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -989,7 +1201,7 @@ ios-light-mode-light-blue:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1035,11 +1247,27 @@ ios-light-mode-light-blue:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - light-blue
 #
 ios-dark-mode-light-blue-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-light-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -1109,11 +1337,27 @@ ios-dark-mode-light-blue-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - light-blue
 #
 ios-dark-mode-light-blue:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-light-blue.jpg')"
   lovelace-background: var(--background-image)
@@ -1183,11 +1427,27 @@ ios-dark-mode-light-blue:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - light-green
 #
 ios-light-mode-light-green-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-light-green.jpg')"
   lovelace-background: var(--background-image)
@@ -1211,7 +1471,7 @@ ios-light-mode-light-green-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1257,11 +1517,27 @@ ios-light-mode-light-green-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - light-green
 #
 ios-light-mode-light-green:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-light-green.jpg')"
   lovelace-background: var(--background-image)
@@ -1285,7 +1561,7 @@ ios-light-mode-light-green:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1331,11 +1607,27 @@ ios-light-mode-light-green:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - light-green
 #
 ios-dark-mode-light-green-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-light-green.jpg')"
   lovelace-background: var(--background-image)
@@ -1405,11 +1697,27 @@ ios-dark-mode-light-green-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - light-green
 #
 ios-dark-mode-light-green:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-light-green.jpg')"
   lovelace-background: var(--background-image)
@@ -1479,11 +1787,27 @@ ios-dark-mode-light-green:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - orange
 #
 ios-light-mode-orange-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-orange.jpg')"
   lovelace-background: var(--background-image)
@@ -1507,7 +1831,7 @@ ios-light-mode-orange-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1553,11 +1877,27 @@ ios-light-mode-orange-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - orange
 #
 ios-light-mode-orange:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-orange.jpg')"
   lovelace-background: var(--background-image)
@@ -1581,7 +1921,7 @@ ios-light-mode-orange:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1627,11 +1967,27 @@ ios-light-mode-orange:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - orange
 #
 ios-dark-mode-orange-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-orange.jpg')"
   lovelace-background: var(--background-image)
@@ -1701,11 +2057,27 @@ ios-dark-mode-orange-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - orange
 #
 ios-dark-mode-orange:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-orange.jpg')"
   lovelace-background: var(--background-image)
@@ -1775,11 +2147,27 @@ ios-dark-mode-orange:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - red
 #
 ios-light-mode-red-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-red.jpg')"
   lovelace-background: var(--background-image)
@@ -1803,7 +2191,7 @@ ios-light-mode-red-alternative:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: "#333333"  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1849,11 +2237,27 @@ ios-light-mode-red-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Light Mode Theme - red
 #
 ios-light-mode-red:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    light: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-red.jpg')"
   lovelace-background: var(--background-image)
@@ -1877,7 +2281,7 @@ ios-light-mode-red:
   sidebar-selected-icon-color: "#8e8e93"  # (light: systemGray5 from iOS light mode, dark: XXX)
   sidebar-selected-text-color: var(--sidebar-selected-icon-color)
   # States and Badges
-  state-icon-color: "#FFF"
+  state-icon-color: "#333333"
   state-icon-active-color: rgba(255, 214, 10, 1)  # or make light icons yellow when active: rgba(255, 214, 10, 1)
   state-icon-unavailable-color: var(--disabled-text-color)
   # Sliders (paper-slider-* removed in HA 2025.5; ha-slider follows primary/accent color)
@@ -1923,11 +2327,27 @@ ios-light-mode-red:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - red
 #
 ios-dark-mode-red-alternative:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('/local/ios-themes/homekit-bg-red.jpg')"
   lovelace-background: var(--background-image)
@@ -1997,11 +2417,27 @@ ios-dark-mode-red-alternative:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
 
 #
 # iOS Dark Mode Theme - red
 #
 ios-dark-mode-red:
+  # Declare the explicit HA mode so unoverridden semantic tokens inherit from
+  # the matching base theme (dark vars in dark themes, light vars in light).
+  modes:
+    dark: {}
   # Global
   background-image: "center / cover no-repeat fixed url('https://cdn.jsdelivr.net/gh/basnijholt/lovelace-ios-themes@a37376d918fcfe4785be99910dc9a7200ac37da9/themes/homekit-bg-red.jpg')"
   lovelace-background: var(--background-image)
@@ -2071,3 +2507,15 @@ ios-dark-mode-red:
   mini-media-player-base-color: white
   mini-media-player-icon-color: white
   codemirror-property: var(--accent-color)
+  # HA semantic primary palette (token system: fill/border/on-primary/text-link)
+  ha-color-primary-05: "#1a0800"
+  ha-color-primary-10: "#331100"
+  ha-color-primary-20: "#663300"
+  ha-color-primary-30: "#994400"
+  ha-color-primary-40: "#ff9409"
+  ha-color-primary-50: "#ff9f09"
+  ha-color-primary-60: "#ffb333"
+  ha-color-primary-70: "#ffcc66"
+  ha-color-primary-80: "#ffe099"
+  ha-color-primary-90: "#fff0cc"
+  ha-color-primary-95: "#fff8e6"
