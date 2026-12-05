@@ -69,6 +69,15 @@ class ThemeRegressionTests(unittest.TestCase):
                 expected = "#FFF" if theme_mode(name) == "dark" else "#333333"
                 self.assertEqual(cfg["state-icon-color"], expected)
 
+    def test_card_background_color_is_opaque(self):
+        # HA's logbook sticky date header (2026.7+) paints itself with
+        # --card-background-color and ghosts entries through translucent
+        # values (issue #9); the token must stay opaque in both modes.
+        for name, cfg in self.themes.items():
+            with self.subTest(theme=name):
+                expected = "#0a0a0a" if theme_mode(name) == "dark" else "#f5f5f5"
+                self.assertEqual(cfg["card-background-color"], expected)
+
     def test_form_vars_present(self):
         for name, cfg in self.themes.items():
             for var in FORM_VARS:

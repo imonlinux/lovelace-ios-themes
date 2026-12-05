@@ -39,7 +39,7 @@ ios-{{ which }}-mode-{{ color }}{{ suffix }}:
   label-badge-text-color: "#F1F1F1"
   label-badge-red: {{ label_badge_red }}  # from Apple systemOrange {{ which }} mode
   # Cards
-  card-background-color: var(--secondary-background-color)  # Unused entities table background
+  card-background-color: {{ card_background_color }}  # opaque; HA logbook date header paints with this token (HA 2026.7+)
   ha-card-border-radius: 20px
   ha-card-background: {{  ha_card_background }}
   rgb-card-background-color: {{ rgb_card_background }} # see https://github.com/basnijholt/lovelace-ios-themes/issues/60
